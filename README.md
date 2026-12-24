@@ -5,9 +5,11 @@
 [![Next.js](https://img.shields.io/badge/Next.js-15-black)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue)](https://www.typescriptlang.org/)
 [![Tests](https://img.shields.io/badge/tests-73_passing-brightgreen)](#testing)
-[![License: MIT](https://img.shields.io/badge/License-MIT-amber)](./LICENSE)
+[![License: commercial](https://img.shields.io/badge/License-commercial-lightgrey)](#license)
 
 BerthWise turns vessel schedules into an optimized berth plan and a rehandle-minimal yard stacking plan. It was designed against a concrete crisis: the Port of Casablanca — handling ~65% of Morocco's foreign trade — saw throughput collapse from ~2,800 to ~800 containers/day, with vessels and trucks waiting hours at anchorage and gates. The engines in this repo (berth allocation × 5 algorithms + an exact solver, crane scheduling, tide windows, yard stacking + relocation, robust planning under ETA uncertainty, ETA prediction, KPI command) attack exactly that kind of congestion.
+
+> **Honesty note:** the crisis figures here come from Moroccan press and social-media coverage of October 2026, not from an audited port dataset. They are shown as *reported* figures to motivate the demo, and should be checked against the port operator's own data before any business case relies on them.
 
 > **Live demo:** deploy this repo to Vercel (zero-config Next.js) and open `/demo`.
 >
@@ -254,6 +256,20 @@ Feasibility (length fit, grain capability, no overlaps, tide windows) holds by c
 - API surface (`POST /plan`) for TOS integration
 - French/Arabic UI localization for Moroccan operators
 
+## Work with us
+
+BerthWise is part of a suite of port-operations tools built around the Port of Casablanca: truck appointments
+([TAS](https://github.com/eliem08/tas-casablanca)), gate automation ([GateWatch](https://github.com/eliem08/gatewatch)),
+berth and yard planning ([BerthWise](https://github.com/eliem08/berthwise)), a digital twin
+([PortTwin](https://github.com/eliem08/porttwin)), and a unified platform demo ([Port Ops](https://github.com/eliem08/port-ops-mvp)).
+
+It is offered to port authorities, terminal operators and logistics integrators as a **paid pilot**: calibration on
+your own data, integration with your terminal and gate systems, and a measured before/after on your operations.
+[Request a pilot conversation](https://github.com/eliem08/berthwise/issues/new?title=BerthWise%20pilot&labels=sales).
+
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+Proprietary. Copyright (c) 2026 Ilyass Emssaad. The source is published so that prospective customers can evaluate it:
+you may run it for 30 days on test or simulated data. Any other use, including deployment on real port operations,
+needs a written agreement. See [LICENSE](LICENSE). Versions published before this change remain under the MIT licence
+they shipped with.
